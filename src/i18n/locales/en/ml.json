@@ -1,5 +1,5 @@
 {
-  "demoNotice": "Indicative estimate based on sample rates. Actual costs depend on local quotes.",
+  "demoNotice": "Indicative estimate based on real rates. Actual costs depending upon local quotes.",
   "inputs": {
     "title": "Estimate your house",
     "noHouse": "No closed house outline found in the plan yet. Draw the outer walls of a house in the Plan section first.",
