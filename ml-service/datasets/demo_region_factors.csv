@@ -1,0 +1,19 @@
+pin_prefix,region,price_factor,is_demo
+40,Mumbai / Thane / Navi Mumbai,1.15,TRUE
+41,Pune and nearby,1,TRUE
+11,Delhi,1.1,TRUE
+56,Bengaluru,1.05,TRUE
+60,Chennai,1.02,TRUE
+57,"Karnataka: Mysuru, Mandya, Hassan, Mangaluru, Udupi, Shivamogga",0.97,TRUE
+58,"Karnataka: Hubballi, Dharwad, Karwar, Ballari, Kalaburagi",0.94,TRUE
+59,"Karnataka: Belagavi, Bagalkot, Vijayapura",0.93,TRUE
+50,Hyderabad / Telangana,1.03,TRUE
+68,Kerala: Kochi and central,1.04,TRUE
+69,Kerala: Thiruvananthapuram and south,1.01,TRUE
+38,Ahmedabad / Gujarat,0.98,TRUE
+30,Jaipur / Rajasthan,0.95,TRUE
+22,Lucknow / Uttar Pradesh,0.92,TRUE
+70,Kolkata / West Bengal,0.99,TRUE
+62,Madurai / Tamil Nadu south,0.96,TRUE
+45,Indore / Madhya Pradesh,0.94,TRUE
+44,Nagpur / Vidarbha,0.95,TRUE

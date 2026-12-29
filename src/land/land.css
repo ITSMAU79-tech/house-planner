@@ -1,0 +1,152 @@
+.land {
+  display: grid;
+  grid-template-columns: minmax(280px, 380px) minmax(0, 1fr);
+  gap: 16px;
+  max-width: 1100px;
+  margin: 0 auto;
+  align-items: start;
+}
+
+.land__result {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.land__title {
+  margin: 0 0 4px;
+  font-size: var(--text-lg);
+  font-weight: 650;
+}
+
+.land__intro {
+  margin: 0 0 8px;
+  font-size: 13px;
+}
+
+.land__group {
+  margin: 16px 0 8px;
+  font-size: 13px;
+  font-weight: 650;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+  color: var(--muted);
+}
+
+.land__group--fail {
+  color: var(--danger);
+}
+
+.land__group--warn {
+  color: var(--warn);
+}
+
+.land__group--ok {
+  color: var(--ok);
+}
+
+.land-field {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  margin-bottom: 10px;
+}
+
+.land-field__label {
+  font-size: 13px;
+}
+
+.land-field__hint {
+  font-size: 12px;
+  color: var(--muted);
+}
+
+.land-control {
+  width: 100%;
+  height: 36px;
+  padding: 0 10px;
+  font: inherit;
+  color: var(--ink);
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-sm);
+}
+
+.land-control:focus {
+  outline: 2px solid var(--accent);
+  outline-offset: 1px;
+}
+
+.land-verdict {
+  border-left: 6px solid var(--line-strong);
+}
+
+.land-verdict--ok {
+  border-left-color: var(--ok);
+}
+
+.land-verdict--warn {
+  border-left-color: var(--warn);
+}
+
+.land-verdict--fail {
+  border-left-color: var(--danger);
+}
+
+.land-verdict__label {
+  font-size: var(--text-lg);
+  font-weight: 700;
+}
+
+.land-verdict--ok .land-verdict__label {
+  color: var(--ok);
+}
+
+.land-verdict--warn .land-verdict__label {
+  color: var(--warn);
+}
+
+.land-verdict--fail .land-verdict__label {
+  color: var(--danger);
+}
+
+.land-verdict__headline {
+  margin-top: 2px;
+  color: var(--muted);
+}
+
+.land-facts {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 6px 16px;
+  margin: 0;
+}
+
+.land-facts dt {
+  color: var(--muted);
+}
+
+.land-facts dd {
+  margin: 0;
+  font-weight: 600;
+  text-align: right;
+}
+
+.land-list {
+  margin: 0;
+  padding-left: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.land__disclaimer {
+  font-size: 12px;
+  margin: 0;
+}
+
+@media (max-width: 800px) {
+  .land {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

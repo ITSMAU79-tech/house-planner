@@ -1,0 +1,15 @@
+item_id,category,unit,spec_economy,spec_standard,spec_premium,price_economy,price_standard,price_premium,is_demo
+cement,Cement,bag (50 kg),PPC 43 grade,PPC 53 grade,OPC 53 grade,380,410,450,TRUE
+steel,Steel,kg,TMT Fe500 (local brand),TMT Fe500D (reputed brand),TMT Fe550D (major brand),60,67,76,TRUE
+walling,Bricks / blocks,piece,Fly-ash brick,Burnt clay / wire-cut brick,AAC block (600x200x200),7,10,55,TRUE
+sand,Sand,cft,River sand substitute (crushed),M-sand,Washed M-sand (zone II),45,55,65,TRUE
+aggregate,Aggregates,cft,20 mm graded,20 mm graded washed,20 mm + 12 mm washed,38,45,52,TRUE
+floor_tiles,Tiles (floor),sq ft,Ceramic 2x2 ft,Vitrified 2x2 ft,Large-format vitrified 2x4 ft,38,62,125,TRUE
+wall_tiles,Tiles (bath/kitchen wall),sq ft,Ceramic 1x1.5 ft,Ceramic gloss 1x2 ft,Digital printed 1x2 ft,32,48,85,TRUE
+paint_interior,Paint (interior),litre,Acrylic distemper,Premium emulsion,Luxury emulsion,110,260,420,TRUE
+paint_exterior,Paint (exterior),litre,Exterior emulsion,Weatherproof exterior emulsion,Premium weatherproof exterior,230,330,480,TRUE
+primer_putty,Primer and putty,litre-equivalent,Cement primer + putty,Acrylic primer + wall putty,Acrylic primer + premium putty,70,95,130,TRUE
+doors,Doors,piece,Flush door with frame,Teak-veneer flush door with frame,Solid wood door with frame,6500,11000,24000,TRUE
+windows,Windows,piece,Powder-coated aluminium sliding,UPVC sliding with mosquito net,Aluminium/UPVC with toughened glass,7500,13500,22000,TRUE
+electrical,Electrical materials,point,Basic modular switches and FR wire,ISI wire with modular switches,Premium wire with premium switches,1100,1500,2400,TRUE
+plumbing,Plumbing materials,point,CPVC/uPVC basic fittings,CPVC/uPVC branded fittings,Premium CPVC with concealed fittings,1500,2200,3600,TRUE

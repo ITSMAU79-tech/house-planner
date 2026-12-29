@@ -1,0 +1,4 @@
+contractor_id,name,services,base_pin,service_pin_prefixes,experience_years,availability,rating,rating_verified,rating_count,price_min_inr_per_sqft,price_max_inr_per_sqft,phone,email,source,is_demo,last_verified_date
+USR-001,Jhonsons and company,full_construction,581352,581,19,available,,FALSE,0,,,9590225851,jhonsoncompany19@gmail.com,"Added by user, person agreed to be listed",FALSE,2026-12-14
+USR-002,shubh devlopers,electrical;plumbing,581303,581,3,available,,FALSE,0,,,7019406020,shubhkadam2008@gmail.com,"Added by user, person agreed to be listed",FALSE,2026-12-14
+USR-003,Deepak Enterprises,full_construction,403802,403,16,limited,,FALSE,0,,,7769873230,deepakdesai@gmail.com,"Added by user, person agreed to be listed (cousin)",FALSE,2026-12-15

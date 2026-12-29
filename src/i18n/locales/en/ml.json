@@ -1,0 +1,90 @@
+{
+  "demoNotice": "Indicative estimate based on sample rates. Actual costs depend on local quotes.",
+  "inputs": {
+    "title": "Estimate your house",
+    "noHouse": "No closed house outline found in the plan yet. Draw the outer walls of a house in the Plan section first.",
+    "fromPlan": "Read from your plan: {{area}} m² footprint, {{rooms}} rooms, {{baths}} bathrooms, {{doors}} doors, {{windows}} windows.",
+    "pin": "PIN code",
+    "quality": "Finish quality",
+    "construction": "Construction",
+    "service": "Contractor service",
+    "calculate": "Calculate",
+    "working": "Working…"
+  },
+  "quality": {
+    "economy": "Economy",
+    "standard": "Standard",
+    "premium": "Premium"
+  },
+  "construction": {
+    "framed_rcc": "Framed RCC",
+    "load_bearing": "Load-bearing walls"
+  },
+  "service": {
+    "full_construction": "Full construction",
+    "civil_work": "Civil work",
+    "interior_finishing": "Interior finishing",
+    "electrical": "Electrical",
+    "plumbing": "Plumbing",
+    "painting": "Painting",
+    "flooring_tiling": "Flooring and tiling",
+    "furniture_carpentry": "Furniture and carpentry"
+  },
+  "cost": {
+    "title": "Cost estimate",
+    "demo": "Rates",
+    "trained": "Trained model",
+    "total": "Total",
+    "material": "Material",
+    "labour": "Labour",
+    "perSqft": "Per sq ft",
+    "range": "Planning range",
+    "selected": "Selected service: {{service}}",
+    "wholeHouse": "Whole house (full construction)",
+    "byService": "Cost by service",
+    "allowance": "Allowance for unlisted items (in full construction only)"
+  },
+  "materials": {
+    "title": "Material list",
+    "item": "Item",
+    "qty": "Qty",
+    "unit": "Unit",
+    "price": "Unit price",
+    "total": "Total",
+    "sum": "Material total",
+    "none": "The demo price list has no items for this service yet, so there is no material list or cost for it."
+  },
+  "contractors": {
+    "title": "Matching contractors",
+    "none": "No contractors match this PIN code and service.",
+    "name": "Contractor",
+    "score": "Score",
+    "why": "Why",
+    "contact": "Contact",
+    "experience": "{{years}} years"
+  },
+  "mine": {
+    "title": "Add a contractor you know",
+    "hint": "Only add people who agreed to be listed. Details are saved on your computer in ml-service/datasets/contractors.csv. After you add the first one, the invented demo contractors are no longer shown.",
+    "name": "Name or business",
+    "phone": "Phone",
+    "email": "Email",
+    "pin": "PIN code",
+    "years": "Years of experience",
+    "availability": "Availability",
+    "avail": {
+      "available": "Available",
+      "limited": "Limited",
+      "unavailable": "Not available",
+      "unknown": "Not sure"
+    },
+    "how": "How do you know them? (optional)",
+    "agree": "This person agreed to be listed",
+    "add": "Add contractor",
+    "saved": "Saved. They now appear for matching PIN codes and services.",
+    "needService": "Choose at least one service.",
+    "yourList": "Contractors you added",
+    "servicesCol": "Services",
+    "remove": "Remove"
+  }
+}
