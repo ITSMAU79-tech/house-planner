@@ -2,7 +2,7 @@
 
 require_once __DIR__ . '/_lib.php';
 
-const ML_BASE_URL = 'http://127.0.0.1:8001';
+$mlBaseUrl = rtrim((string)(getenv('ML_SERVICE_URL') ?: ($_ENV['ML_SERVICE_URL'] ?? 'http://127.0.0.1:8001')), '/');
 const ML_MAX_BODY = 65536;
 const ML_ACTIONS = [
     'materials' => 'materials',
@@ -49,14 +49,14 @@ if (!function_exists('curl_init')) {
     fail(500, 'no_curl', 'The PHP curl extension is required for the ML service');
 }
 
-$ch = curl_init(ML_BASE_URL . '/' . ML_ACTIONS[$action]);
+$ch = curl_init($mlBaseUrl . '/' . ML_ACTIONS[$action]);
 curl_setopt_array($ch, [
     CURLOPT_POST => true,
     CURLOPT_POSTFIELDS => json_encode($decoded === [] ? new stdClass() : $decoded),
     CURLOPT_HTTPHEADER => ['Content-Type: application/json'],
     CURLOPT_RETURNTRANSFER => true,
-    CURLOPT_CONNECTTIMEOUT => 2,
-    CURLOPT_TIMEOUT => 20,
+    CURLOPT_CONNECTTIMEOUT => 5,
+    CURLOPT_TIMEOUT => 60,
 ]);
 $body = curl_exec($ch);
 $status = (int)curl_getinfo($ch, CURLINFO_HTTP_CODE);
