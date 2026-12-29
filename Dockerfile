@@ -18,6 +18,7 @@ COPY docker/php/house-planner.ini $PHP_INI_DIR/conf.d/zz-house-planner.ini
 COPY docker/house-boot.php /usr/local/lib/house-planner/boot.php
 COPY docker/healthcheck.php /usr/local/lib/house-planner/healthcheck.php
 COPY docker/entrypoint.sh /usr/local/bin/house-entrypoint
+RUN sed -i 's/\r$//' /usr/local/bin/house-entrypoint && chmod +x /usr/local/bin/house-entrypoint
 COPY --from=build /app/dist/ /var/www/html/
 RUN mkdir -p "$HOUSE_STORAGE" \
  && chown root:root /var/www/html && chmod 755 /var/www/html \
