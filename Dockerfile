@@ -5,8 +5,7 @@ RUN npm ci --no-audit --no-fund
 COPY index.html vite.config.ts tsconfig.json tsconfig.app.json tsconfig.node.json ./
 COPY public ./public
 COPY src ./src
-RUN npm run build \
- && rm -f dist/data/.htaccess dist/plans/.htaccess
+RUN npm run build && rm -rf dist/data/.htaccess dist/plans/.htaccess
 
 FROM php:8.3-apache
 ENV HOUSE_STORAGE=/var/lib/house-planner
