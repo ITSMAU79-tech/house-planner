@@ -2,7 +2,18 @@
 
 require_once __DIR__ . '/_lib.php';
 
-$mlBaseUrl = rtrim((string)(getenv('ML_SERVICE_URL') ?: ($_ENV['ML_SERVICE_URL'] ?? 'http://127.0.0.1:8001')), '/');
+$mlEnv = getenv('ML_SERVICE_URL');
+if ($mlEnv === false || $mlEnv === '') {
+    $mlEnv = $_SERVER['ML_SERVICE_URL'] ?? ($_ENV['ML_SERVICE_URL'] ?? '');
+}
+if ($mlEnv === '' && function_exists('apache_getenv')) {
+    $apacheEnv = apache_getenv('ML_SERVICE_URL');
+    if ($apacheEnv !== false) {
+        $mlEnv = $apacheEnv;
+    }
+}
+$mlBaseUrl = rtrim((string)($mlEnv !== '' ? $mlEnv : 'http://127.0.0.1:8001'), '/');
+
 const ML_MAX_BODY = 65536;
 const ML_ACTIONS = [
     'materials' => 'materials',
@@ -60,10 +71,16 @@ curl_setopt_array($ch, [
 ]);
 $body = curl_exec($ch);
 $status = (int)curl_getinfo($ch, CURLINFO_HTTP_CODE);
+$errno = curl_errno($ch);
+$err = curl_error($ch);
 curl_close($ch);
 
 if ($body === false || $status === 0) {
-    fail(503, 'ml_unavailable', 'The ML service is not running. Start it with: python -m uvicorn api_server:app --host 127.0.0.1 --port 8001');
+    fail(
+        503,
+        'ml_unavailable',
+        "ML request failed to {$mlBaseUrl} (curl {$errno}: {$err}). Start locally with: python -m uvicorn api_server:app --host 127.0.0.1 --port 8001"
+    );
 }
 
 $out = json_decode((string)$body, true);
