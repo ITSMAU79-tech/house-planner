@@ -19,7 +19,7 @@ export function Header({ section }: { section: SectionId }) {
   const viewOnly = useViewOnly()
   const tabs = sections.map((s) => ({
     value: s.id,
-    label: t(narrow && 'short' in s ? s.short : s.label),
+    label: t((narrow && 'short' in s ? s.short : s.label) as string),
     href: sectionHref(s.id),
   }))
   const subtitle = plan

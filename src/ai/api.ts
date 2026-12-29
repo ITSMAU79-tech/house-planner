@@ -1,11 +1,11 @@
 export type MlError = { error: string; message: string }
 
 export class MlRequestError extends Error {
-  constructor(
-    message: string,
-    public code: string,
-  ) {
+  code: string
+
+  constructor(message: string, code: string) {
     super(message)
+    this.code = code
   }
 }
 
