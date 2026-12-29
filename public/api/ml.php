@@ -12,7 +12,7 @@ if ($mlEnv === '' && function_exists('apache_getenv')) {
         $mlEnv = $apacheEnv;
     }
 }
-$mlBaseUrl = rtrim((string)($mlEnv !== '' ? $mlEnv : 'http://127.0.0.1:8001'), '/');
+$mlBaseUrl = rtrim((string)($mlEnv !== '' ? $mlEnv : 'https://house-planner-ml.onrender.com'), '/'); 'http://127.0.0.1:8001'), '/');
 
 const ML_MAX_BODY = 65536;
 const ML_ACTIONS = [
